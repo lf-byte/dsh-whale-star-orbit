@@ -1,0 +1,3 @@
+- insert:
+    - id: ui-skin-whale-orbit
+      name: '@local/dsh-client-ui-skin-whale-orbit'

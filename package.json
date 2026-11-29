@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-client-ui-skin-whale-orbit",
+  "description": "DeepSeek Whale Girl Star-Orbit theme for DeepSeek Harness: HiDPI velvet night canvas, celestial astrolabe, bottom-right whale-girl halo sprite, sleeping moon whale, and translucent glass UI with one-click toggle.",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "license": "MIT",
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "assets/runtime"
+  ]
+}
